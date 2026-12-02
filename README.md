@@ -1,10 +1,7 @@
 # Customer Support Assistant
 
 
-A customer support assistant for Udacity Assignment 02, built with Python,
-Strands, and Amazon Bedrock AgentCore. One conversation can track an order,
-process a refund, retrieve catalog policies, remember customer preferences,
-calculate loyalty discounts, or read a live website.
+An asynchronous customer support AI agent built with Python, Strands, and Amazon Bedrock AgentCore. Within a single conversation, it tracks orders, processes refunds, retrieves catalog policies via RAG, recalls cross-session customer preferences, calculates loyalty discounts, and reads live web pages.
 
 ## About
 
@@ -38,14 +35,7 @@ and integration details.
 
 ## Project status
 
-The required implementation and all six live scenarios were completed on
-September 18, 2026, India time. The two reviewer corrections were also verified
-on the deployed runtime. Udacity re-review remains pending; the revised package
-has not been uploaded to the portal.
-
-Test resources were removed after evidence capture. This repository contains
-recorded results and a blank configuration template, so new resources are needed
-before redeployment. The test badge represents that completed run.
+All six end-to-end scenarios—order tracking, Lambda refund processing, RAG policy lookup, cross-session memory, loyalty calculation, and live browser retrieval—were deployed and verified on AWS. Live cloud resources were torn down after evidence capture to avoid ongoing AWS charges; this repository includes the full recorded test outputs and a blank `config.json` template ready for fresh deployment.
 
 ## Repository contents
 
@@ -64,8 +54,8 @@ before redeployment. The test badge represents that completed run.
 Use Python 3.13 and complete the course Environment Setup in `us-east-1`.
 
 ```powershell
-git clone <repository-url>
-cd AI-Support-Agent
+git clone https://github.com/rreeyyaannsshh/ai-support-agent.git
+cd ai-support-agent
 python -m venv .venv
 .venv\Scripts\python.exe -m pip install -r requirements.txt
 .venv\Scripts\python.exe -m pip install bedrock-agentcore-starter-toolkit==0.3.12
@@ -95,6 +85,6 @@ records that account choice and the cleanup.
 
 ## License
 
-Licensed under the [MIT License](LICENSE). This is a coursework implementation
-using starter fixtures; production controls are discussed in the architecture
-guide and reflection.
+## License
+
+Licensed under the MIT License. Built as a capstone project for the Udacity Future AWS Agentic AI Business Professional Nanodegree; production architecture trade-offs and operational controls are detailed in the architecture guide and engineering reflection.
